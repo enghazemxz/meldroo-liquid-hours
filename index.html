@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Liquid Auth — Meldroo</title><link rel="stylesheet" href="styles.css"><script src="tide.js" defer></script></head>
+<body><main><section class="auth-card" aria-label="Sign in or create an account" data-mode="signin">
+<form id="signup" class="form form-left" aria-hidden="true" inert>
+<h1>Create account.</h1><p class="description">Let’s get you started.</p>
+<label for="signup-email">Email address</label><input id="signup-email" name="email" type="email" placeholder="hello@example.com" autocomplete="email" required>
+<label for="signup-password">Password</label><div class="password"><input id="signup-password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required><button type="button" class="show" data-password aria-pressed="false">Show</button></div>
+<button class="submit" type="submit">Create account <span aria-hidden="true">→</span></button><div class="switch">Already a member? <button type="button" data-switch="0">Sign in</button></div><p class="status" role="status"></p>
+</form>
+<form id="signin" class="form form-right">
+<h1>Welcome back.</h1><p class="description">Sign in to your workspace.</p>
+<label for="signin-email">Email address</label><input id="signin-email" name="email" type="email" placeholder="hello@example.com" autocomplete="email" required>
+<label for="signin-password">Password</label><div class="password"><input id="signin-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required><button type="button" class="show" data-password aria-pressed="false">Show</button></div>
+<button class="submit" type="submit">Sign in <span aria-hidden="true">→</span></button><div class="switch">New to Meldroo? <button type="button" data-switch="1">Create an account</button></div><p class="status" role="status"></p>
+</form>
+<canvas id="liquid" aria-hidden="true"></canvas>
+<div class="promo promo-left" id="promo-left" aria-hidden="true"><img src="wordmark.png" alt=""><div><h2>Good to<br>see you.</h2><p>Great work starts here.</p></div><div class="rule"></div></div>
+<div class="promo promo-right" id="promo-right" aria-hidden="true"><img src="wordmark.png" alt=""><div><h2>Hello,<br>friend.</h2><p>Your ideas start here.</p></div><div class="rule"></div></div>
+</section><footer>Liquid Auth by <a href="https://meldroo.com">Meldroo</a> · Interactive UI demo</footer></main></body></html>
